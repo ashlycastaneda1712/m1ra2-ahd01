@@ -1,0 +1,32 @@
+.contenedor{
+    max-width: 1440px;
+    margin: auto;
+    display: grid;
+    grid-template-areas:
+    "encabezado encabezado encabezado"
+    "menu contenido login"
+    "pie pie pie";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 350px 900px 50px;
+
+}
+header{
+    grid-area: encabezado;
+    background-color: rgba(28, 61, 127, 0.802);
+}
+nav{
+    grid-area: menu;
+    background-color: rgb(127, 202, 255);
+}
+main{
+    grid-area: contenido;
+    background-color: rgb(245, 241, 236);
+}
+.login{
+    grid-area: login;
+    background-color: bisque;
+}
+footer{
+    grid-area: pie;
+    background-color: rgba(3, 16, 43, 0.784);
+}

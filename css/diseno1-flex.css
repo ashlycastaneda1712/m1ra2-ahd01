@@ -1,0 +1,28 @@
+.contenedor-principal{
+    max-width: 1440px;
+    margin: auto;
+}
+.contenedor{
+    display: flex;
+    height: 900px;
+}
+header{
+    height: 350px;
+    background-color: rgba(6, 22, 94, 0.721);
+}
+footer{
+    height: 50px;
+    background-color: bisque;
+}
+nav{
+    background-color: rgba(0, 0, 255, 0.41);
+    width: 25%;
+}
+main{
+    background-color: rgba(137, 43, 226, 0.389);
+    width: 50%;
+}
+.login{
+    background-color: rgba(165, 42, 42, 0.237);
+    width: 25%;
+}
